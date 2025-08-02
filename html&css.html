@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JJ Speed Automotive Zone</title>
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* HEADER */
+    header {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem;
+      position: relative;
+      overflow: hidden;
+    }
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: .5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+    .btn {
+      display: inline-block;
+      background: #ff3c00;
+      color: #fff;
+      padding: 0.6rem 1.2rem;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 15px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #ff5722;
+      transform: scale(1.05);
+    }
+
+    /* NAVIGATION */
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      background: #333;
+      flex-wrap: wrap;
+    }
+    nav ul li a {
+      color: #fff;
+      padding: 1rem;
+      display: block;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    nav ul li a:hover {
+      background: #ff3c00;
+    }
+
+    /* CONTAINER */
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      overflow: hidden;
+      padding: 2rem 0;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 1rem;
+      color: #222;
+    }
+
+    /* SECTIONS */
+    section {
+      background: #fff;
+      padding: 1.5rem;
+      margin: 1rem 0;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    section p {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+    blockquote {
+      text-align: center;
+      font-style: italic;
+      margin-top: 10px;
+    }
+
+    /* GRID SECTIONS */
+    .services, .heroes, .upgrades, .feedback {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      text-align: center;
+    }
+    .card {
+      background: #fafafa;
+      border-radius: 8px;
+      padding: 1rem;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    /* CONTACT FORM */
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      margin-top: 1rem;
+    }
+    input, textarea {
+      padding: 0.6rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    textarea {
+      resize: none;
+    }
+
+    /* STARS */
+    .stars {
+      color: gold;
+    }
+
+    /* MOVING BIKE ANIMATION */
+    .bike-animation {
+      position: absolute;
+      bottom: -10px;
+      left: -150px;
+      width: 120px;
+      animation: moveBike 12s linear infinite;
+    }
+    @keyframes moveBike {
+      0% { left: -150px; }
+      50% { transform: rotate(5deg); }
+      100% { left: 110%; }
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      background: #111;
+      color: #fff;
+      padding: 1rem 0;
+      margin-top: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.6rem;
+      }
+      .bike-animation {
+        width: 90px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>JJ Speed Automotive Zone</h1>
+    <p>Your Bike’s Best Friend – Service, Speed & Style!</p>
+    <a href="#contact" class="btn">🚀 Book a Service</a>
+    <img src="https://cdn.pixabay.com/photo/2016/04/05/01/19/motorcycle-1300150_1280.png" alt="Moving Bike" class="bike-animation">
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#heroes">Bike Hero</a></li>
+      <li><a href="#upgrades">Upgrades</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#feedback">Feedback</a></li>
+    </ul>
+  </nav>
+
+  <div class="container" id="home">
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Us</h2>
+      <p>Welcome to <strong>JJ Speed Automotive Zone</strong> – Your Trusted Bike Care Partner.</p>
+      <p>We offer top‑notch services to keep your bikes running smoothly and looking sharp.</p>
+      <blockquote>“Where passion meets performance – we treat every bike like our own.”</blockquote>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <h2>Our Services</h2>
+      <div class="services">
+        <div class="card"><img src="https://cdn.pixabay.com/photo/2018/04/29/17/29/motorcycle-3361297_1280.jpg" alt=""><h4>🛠 General Service</h4></div>
+        <div class="card"><img src="https://cdn.pixabay.com/photo/2018/01/06/17/51/motorcycle-3060986_1280.jpg" alt=""><h4>💧 Washing</h4></div>
+        <div class="card"><img src="https://cdn.pixabay.com/photo/2016/11/22/23/11/wax-1851457_1280.jpg" alt=""><h4>✨ Waxing & Polishing</h4></div>
+        <div class="card"><img src="https://cdn.pixabay.com/photo/2014/09/25/21/33/motorcycle-461007_1280.jpg" alt=""><h4>⚡ Performance Upgrade</h4></div>
+        <div class="card"><img src="https://cdn.pixabay.com/photo/2016/11/29/09/08/motorcycle-1865600_1280.jpg" alt=""><h4>🔧 Full Vehicle Restore</h4></div>
+      </div>
+    </section>
+
+    <!-- HEROES -->
+    <section id="heroes">
+      <h2>Meet Our Bike Heroes</h2>
+      <div class="heroes">
+        <div class="card"><img src="https://cdn.pixabay.com/photo/2018/06/22/07/14/mechanic-3482421_1280.jpg" alt=""><h4>🏍 Engine Specialist</h4></div>
+        <div class="card"><img src="https://cdn.pixabay.com/photo/2018/03/07/22/01/motorcycle-3201585_1280.jpg" alt=""><h4>🔩 Upgrades & Performance</h4></div>
+      </div>
+    </section>
+
+    <!-- UPGRADES -->
+    <section id="upgrades">
+      <h2>Latest Upgrades</h2>
+      <div class="upgrades">
+        <div class="card"><img src="https://cdn.pixabay.com/photo/2015/11/16/16/28/motorcycle-1045239_1280.jpg" alt=""><h4>⚡ Exhaust System Upgrade</h4></div>
+        <div class="card"><img src="https://cdn.pixabay.com/photo/2016/11/18/14/04/turbo-1838098_1280.jpg" alt=""><h4>🔥 Turbo Boost Kits</h4></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>📞 Majid: 8197276163</p>
+      <p>📞 Mohammed Maaz: 6357929803</p>
+      <p>📧 Email: jjspeedautomotivezone@gmail.com</p>
+
+      <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+
+    <!-- FEEDBACK -->
+    <section id="feedback">
+      <h2>Customer Feedback</h2>
+      <div class="feedback">
+        <div class="card"><span class="stars">⭐⭐⭐⭐⭐</span><br>"Best bike service I’ve ever experienced!" – Sameer</div>
+        <div class="card"><span class="stars">⭐⭐⭐⭐</span><br>"Great upgrades and detailing, my bike looks brand new." – Alice</div>
+        <div class="card"><span class="stars">⭐⭐⭐⭐⭐</span><br>"Affordable and professional service!" – Radhika</div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2025 JJ Speed Automotive Zone | "We Restore Speed, Shine & Power!"</p>
+  </footer>
+</body>
+</html>
